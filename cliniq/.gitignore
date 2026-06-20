@@ -1,0 +1,10 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+data/chroma_db/
+database/trials.db
+*.log
+.DS_Store
+eval_results*.json
